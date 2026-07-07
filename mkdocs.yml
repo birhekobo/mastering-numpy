@@ -1,0 +1,189 @@
+site_name: Mastering NumPy
+site_description: A comprehensive guide to NumPy for scientific computing and data analysis
+site_author: NumPy Mastery Team
+site_url: https://birhekobo.github.io/mastering-numpy
+repo_name: mastering-numpy
+repo_url: https://github.com/birhekobo/mastering-numpy
+edit_uri: edit/main/docs/
+
+copyright: Copyright &copy; 2026 NumPy Mastery
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.tooltips
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+    admonition:
+      note: octicons/tag-16
+      tip: octicons/light-bulb-16
+      warning: octicons/alert-16
+      danger: octicons/flame-16
+      question: octicons/question-16
+      info: octicons/info-16
+
+plugins:
+  - search
+  - git-revision-date-localized:
+      enable_creation_date: true
+      fallback_to_build_date: true
+      enable_git_follow: false
+  - minify:
+      minify_html: true
+  - glightbox
+  - mkdocs-jupyter:
+      include: ["*.ipynb"]
+      ignore_h1_titles: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.betterem
+  - attr_list
+  - md_in_html
+  - footnotes
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 4
+
+extra_javascript:
+  - assets/javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/birhekobo/mastering-numpy
+    - icon: fontawesome/brands/python
+      link: https://python.org
+    - icon: fontawesome/solid/globe
+      link: https://numpy.org
+  generator: false
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - Syllabus: syllabus.md
+  - Getting Started: getting-started.md
+  - Modules:
+    - "Module 1: Introduction to NumPy": modules/module01-introduction.md
+    - "Module 2: NumPy Arrays": modules/module02-numpy-arrays.md
+    - "Module 3: Creating Arrays": modules/module03-creating-arrays.md
+    - "Module 4: Array Indexing and Slicing": modules/module04-indexing-slicing.md
+    - "Module 5: Mathematical Operations": modules/module05-mathematical-operations.md
+    - "Module 6: Statistics with NumPy": modules/module06-statistics.md
+    - "Module 7: Linear Algebra": modules/module07-linear-algebra.md
+    - "Module 8: Random Numbers and Simulation": modules/module08-random-simulations.md
+    - "Module 9: Array Manipulation": modules/module09-array-manipulation.md
+    - "Module 10: Performance Optimization": modules/module10-performance-optimization.md
+    - "Module 11: Scientific Applications": modules/module11-scientific-applications.md
+    - "Module 12: NumPy for Machine Learning": modules/module12-machine-learning.md
+    - "Module 13: Visualization": modules/module13-visualization.md
+    - "Module 14: Working with Scientific Libraries": modules/module14-scientific-libraries.md
+    - "Module 15: Capstone Projects": modules/module15-capstone-projects.md
+  - Projects:
+    - Climate Data Analysis: projects/project01-climate-dashboard.md
+    - Rainfall Trend Analysis: projects/project02-rainfall-trend.md
+    - Temperature Analysis: projects/project03-temperature-analysis.md
+    - DEM Processing: projects/project04-dem-processing.md
+    - Satellite Image Processing: projects/project05-satellite-image.md
+    - NDVI Computation: projects/project06-ndvi.md
+    - Land Cover Statistics: projects/project07-land-cover.md
+    - Hydrological Analysis: projects/project08-hydrological.md
+    - Environmental Monitoring: projects/project09-environmental-monitoring.md
+    - ML Data Preparation: projects/project10-ml-data-prep.md
+  - Exercises:
+    - Module 1: exercises/module01-exercises.md
+    - Module 2: exercises/module02-exercises.md
+    - Module 3: exercises/module03-exercises.md
+    - Module 4: exercises/module04-exercises.md
+    - Module 5: exercises/module05-exercises.md
+    - Module 6: exercises/module06-exercises.md
+    - Module 7: exercises/module07-exercises.md
+    - Module 8: exercises/module08-exercises.md
+    - Module 9: exercises/module09-exercises.md
+    - Module 10: exercises/module10-exercises.md
+    - Module 11: exercises/module11-exercises.md
+    - Module 12: exercises/module12-exercises.md
+    - Module 13: exercises/module13-exercises.md
+    - Module 14: exercises/module14-exercises.md
+    - Module 15: exercises/module15-exercises.md
+  - Quizzes:
+    - Module 1: quizzes/quiz01.md
+    - Module 2: quizzes/quiz02.md
+    - Module 3: quizzes/quiz03.md
+    - Module 4: quizzes/quiz04.md
+    - Module 5: quizzes/quiz05.md
+    - Module 6: quizzes/quiz06.md
+    - Module 7: quizzes/quiz07.md
+    - Module 8: quizzes/quiz08.md
+    - Module 9: quizzes/quiz09.md
+    - Module 10: quizzes/quiz10.md
+    - Module 11: quizzes/quiz11.md
+    - Module 12: quizzes/quiz12.md
+    - Module 13: quizzes/quiz13.md
+    - Module 14: quizzes/quiz14.md
+    - Module 15: quizzes/quiz15.md
+  - Assignments:
+    - Week 1: assignments/week01.md
+    - Week 2: assignments/week02.md
+    - Week 3: assignments/week03.md
+    - Week 4: assignments/week04.md
+    - Week 5: assignments/week05.md
+  - Assessments:
+    - Mid-Course Assessment: assessments/mid-course.md
+    - Final Capstone: assessments/final-capstone.md
+  - Notebooks: https://github.com/birhekobo/mastering-numpy/tree/main/notebooks
+  - Datasets: https://github.com/birhekobo/mastering-numpy/tree/main/datasets

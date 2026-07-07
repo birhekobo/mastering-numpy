@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.jupyter/
+
+# Environment
+.env
+.venv/
+venv/
+env/
+ENV/
+.conda/
+conda-env/
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Documentation
+site/
+_site/
+.cache/
+*.tmp
+
+# Typst
+typst/output/
+*.pdf
+
+# Data
+*.nc
+*.tif
+*.tiff
+*.h5
+*.hdf5
+*.grib
+*.grib2
+datasets/raw/
+!datasets/synthetic/*.py
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Large files
+*.npy
+*.npz
+*.pickle
+*.pkl
+*.joblib
+
+# Logs
+*.log

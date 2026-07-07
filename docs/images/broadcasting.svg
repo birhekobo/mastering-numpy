@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="Consolas, monospace">
+  <title>NumPy Broadcasting Diagram</title>
+
+  <rect width="720" height="340" fill="#f8f9fa" rx="8"/>
+
+  <text x="360" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#333">NumPy Broadcasting: (3,1) + (1,4) = (3,4)</text>
+
+  <!-- Array A: 3x1 -->
+  <g transform="translate(30, 55)">
+    <rect x="0" y="0" width="120" height="200" fill="#e3f2fd" stroke="#1565c0" stroke-width="2" rx="4"/>
+    <text x="60" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#1565c0">A</text>
+    <text x="60" y="38" text-anchor="middle" font-size="11" fill="#666">shape (3,1)</text>
+    <rect x="10" y="48" width="100" height="40" fill="#42a5f5" rx="3"/>
+    <text x="60" y="73" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">1</text>
+    <rect x="10" y="96" width="100" height="40" fill="#1e88e5" rx="3"/>
+    <text x="60" y="121" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">2</text>
+    <rect x="10" y="144" width="100" height="40" fill="#1565c0" rx="3"/>
+    <text x="60" y="169" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">3</text>
+  </g>
+
+  <!-- Plus sign -->
+  <text x="175" y="155" text-anchor="middle" font-size="28" fill="#333" font-weight="bold">+</text>
+
+  <!-- Array B: 1x4 -->
+  <g transform="translate(210, 125)">
+    <rect x="0" y="0" width="240" height="60" fill="#fce4ec" stroke="#c62828" stroke-width="2" rx="4"/>
+    <text x="120" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#c62828">B</text>
+    <text x="120" y="32" text-anchor="middle" font-size="11" fill="#666">shape (1,4)</text>
+    <rect x="8" y="38" width="48" height="16" fill="#ef5350" rx="2"/>
+    <text x="32" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">10</text>
+    <rect x="64" y="38" width="48" height="16" fill="#e53935" rx="2"/>
+    <text x="88" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">20</text>
+    <rect x="120" y="38" width="48" height="16" fill="#d32f2f" rx="2"/>
+    <text x="144" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">30</text>
+    <rect x="176" y="38" width="48" height="16" fill="#b71c1c" rx="2"/>
+    <text x="200" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">40</text>
+  </g>
+
+  <!-- Equals sign -->
+  <text x="480" y="155" text-anchor="middle" font-size="28" fill="#333" font-weight="bold">=</text>
+
+  <!-- Result: 3x4 -->
+  <g transform="translate(510, 55)">
+    <rect x="0" y="0" width="178" height="200" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" rx="4"/>
+    <text x="89" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#2e7d32">Result</text>
+    <text x="89" y="38" text-anchor="middle" font-size="11" fill="#666">shape (3,4)</text>
+    <!-- Row 0 -->
+    <rect x="6" y="48" width="38" height="40" fill="#a5d6a7" rx="3"/>
+    <text x="25" y="73" text-anchor="middle" font-size="11" fill="#1b5e20">11</text>
+    <rect x="48" y="48" width="38" height="40" fill="#81c784" rx="3"/>
+    <text x="67" y="73" text-anchor="middle" font-size="11" fill="#1b5e20">21</text>
+    <rect x="90" y="48" width="38" height="40" fill="#66bb6a" rx="3"/>
+    <text x="109" y="73" text-anchor="middle" font-size="11" fill="#fff">31</text>
+    <rect x="132" y="48" width="38" height="40" fill="#4caf50" rx="3"/>
+    <text x="151" y="73" text-anchor="middle" font-size="11" fill="#fff">41</text>
+    <!-- Row 1 -->
+    <rect x="6" y="96" width="38" height="40" fill="#81c784" rx="3"/>
+    <text x="25" y="121" text-anchor="middle" font-size="11" fill="#1b5e20">12</text>
+    <rect x="48" y="96" width="38" height="40" fill="#66bb6a" rx="3"/>
+    <text x="67" y="121" text-anchor="middle" font-size="11" fill="#fff">22</text>
+    <rect x="90" y="96" width="38" height="40" fill="#4caf50" rx="3"/>
+    <text x="109" y="121" text-anchor="middle" font-size="11" fill="#fff">32</text>
+    <rect x="132" y="96" width="38" height="40" fill="#388e3c" rx="3"/>
+    <text x="151" y="121" text-anchor="middle" font-size="11" fill="#fff">42</text>
+    <!-- Row 2 -->
+    <rect x="6" y="144" width="38" height="40" fill="#66bb6a" rx="3"/>
+    <text x="25" y="169" text-anchor="middle" font-size="11" fill="#fff">13</text>
+    <rect x="48" y="144" width="38" height="40" fill="#4caf50" rx="3"/>
+    <text x="67" y="169" text-anchor="middle" font-size="11" fill="#fff">23</text>
+    <rect x="90" y="144" width="38" height="40" fill="#388e3c" rx="3"/>
+    <text x="109" y="169" text-anchor="middle" font-size="11" fill="#fff">33</text>
+    <rect x="132" y="144" width="38" height="40" fill="#1b5e20" rx="3"/>
+    <text x="151" y="169" text-anchor="middle" font-size="11" fill="#fff">43</text>
+  </g>
+
+  <!-- Broadcast arrows explanation -->
+  <g transform="translate(30, 275)">
+    <rect x="0" y="0" width="660" height="50" fill="#fff3e0" stroke="#ff9800" stroke-width="1" rx="6"/>
+    <text x="330" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="#e65100">Broadcasting Rule</text>
+    <text x="330" y="38" text-anchor="middle" font-size="11" fill="#555">A is stretched along columns (1 → 4), B is stretched along rows (1 → 3)</text>
+  </g>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" font-family="Consolas, monospace">
+  <title>NumPy Array Diagram</title>
+
+  <rect width="600" height="420" fill="#f8f9fa" rx="8"/>
+
+  <text x="300" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#333">NumPy Array: shape=(3,4), dtype=float64, strides=(32,8)</text>
+
+  <!-- Grid: 3 rows x 4 columns -->
+  <g transform="translate(80, 60)">
+    <rect x="0" y="0" width="320" height="240" fill="none" stroke="#333" stroke-width="2" rx="4"/>
+    <!-- Row labels -->
+    <text x="-10" y="35" text-anchor="end" font-size="13" fill="#666">row 0</text>
+    <text x="-10" y="115" text-anchor="end" font-size="13" fill="#666">row 1</text>
+    <text x="-10" y="195" text-anchor="end" font-size="13" fill="#666">row 2</text>
+    <!-- Grid lines -->
+    <line x1="0" y1="80" x2="320" y2="80" stroke="#ccc" stroke-width="1"/>
+    <line x1="0" y1="160" x2="320" y2="160" stroke="#ccc" stroke-width="1"/>
+    <line x1="80" y1="0" x2="80" y2="240" stroke="#ccc" stroke-width="1"/>
+    <line x1="160" y1="0" x2="160" y2="240" stroke="#ccc" stroke-width="1"/>
+    <line x1="240" y1="0" x2="240" y2="240" stroke="#ccc" stroke-width="1"/>
+    <!-- Column labels -->
+    <text x="40" y="270" text-anchor="middle" font-size="13" fill="#666">col 0</text>
+    <text x="120" y="270" text-anchor="middle" font-size="13" fill="#666">col 1</text>
+    <text x="200" y="270" text-anchor="middle" font-size="13" fill="#666">col 2</text>
+    <text x="280" y="270" text-anchor="middle" font-size="13" fill="#666">col 3</text>
+    <!-- Data cells -->
+    <rect x="2" y="2" width="76" height="76" fill="#e3f2fd" rx="2"/>
+    <rect x="82" y="2" width="76" height="76" fill="#bbdefb" rx="2"/>
+    <rect x="162" y="2" width="76" height="76" fill="#90caf9" rx="2"/>
+    <rect x="242" y="2" width="76" height="76" fill="#64b5f6" rx="2"/>
+    <rect x="2" y="82" width="76" height="76" fill="#42a5f5" rx="2"/>
+    <rect x="82" y="82" width="76" height="76" fill="#2196f3" rx="2"/>
+    <rect x="162" y="82" width="76" height="76" fill="#1e88e5" rx="2"/>
+    <rect x="242" y="82" width="76" height="76" fill="#1976d2" rx="2"/>
+    <rect x="2" y="162" width="76" height="76" fill="#1565c0" rx="2"/>
+    <rect x="82" y="162" width="76" height="76" fill="#0d47a1" rx="2"/>
+    <rect x="162" y="162" width="76" height="76" fill="#0a3d91" rx="2"/>
+    <rect x="242" y="162" width="76" height="76" fill="#072e6e" rx="2"/>
+  </g>
+
+  <!-- Shape annotation -->
+  <g transform="translate(440, 70)">
+    <rect x="0" y="0" width="140" height="50" fill="#fff3e0" stroke="#ff9800" stroke-width="1.5" rx="6"/>
+    <text x="12" y="20" font-size="11" fill="#e65100" font-weight="bold">shape</text>
+    <text x="12" y="40" font-size="14" fill="#333">(3, 4)</text>
+    <line x1="440" y1="95" x2="400" y2="180" stroke="#ff9800" stroke-width="1.5" stroke-dasharray="4"/>
+  </g>
+
+  <!-- dtype annotation -->
+  <g transform="translate(440, 140)">
+    <rect x="0" y="0" width="140" height="50" fill="#e8f5e9" stroke="#4caf50" stroke-width="1.5" rx="6"/>
+    <text x="12" y="20" font-size="11" fill="#2e7d32" font-weight="bold">dtype</text>
+    <text x="12" y="40" font-size="14" fill="#333">float64</text>
+    <line x1="440" y1="165" x2="400" y2="200" stroke="#4caf50" stroke-width="1.5" stroke-dasharray="4"/>
+  </g>
+
+  <!-- strides annotation -->
+  <g transform="translate(440, 210)">
+    <rect x="0" y="0" width="140" height="50" fill="#f3e5f5" stroke="#9c27b0" stroke-width="1.5" rx="6"/>
+    <text x="12" y="20" font-size="11" fill="#6a1b9a" font-weight="bold">strides</text>
+    <text x="12" y="40" font-size="14" fill="#333">(32, 8)</text>
+    <line x1="440" y1="235" x2="400" y2="240" stroke="#9c27b0" stroke-width="1.5" stroke-dasharray="4"/>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(80, 340)">
+    <rect x="0" y="0" width="14" height="14" fill="#e3f2fd" rx="2"/>
+    <text x="20" y="12" font-size="12" fill="#555">low values</text>
+    <rect x="120" y="0" width="14" height="14" fill="#072e6e" rx="2"/>
+    <text x="140" y="12" font-size="12" fill="#555">high values</text>
+  </g>
+</svg>
